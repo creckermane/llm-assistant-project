@@ -1,0 +1,5 @@
+faker
+streamlit
+pandas
+ollama
+chromadb
